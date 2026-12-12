@@ -1,6 +1,6 @@
 # Program to find the highest number
 
-a = 20
+a = 30
 b = 79
 c = 15
 
