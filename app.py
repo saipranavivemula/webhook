@@ -1,7 +1,7 @@
 # Program to find the highest number
 
 a = 10
-b = 25
+b = 79
 c = 15
 
 highest = max(a, b, c)
